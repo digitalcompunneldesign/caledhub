@@ -1446,6 +1446,10 @@ body{background-image:linear-gradient(var(--grid-line) 1px,transparent 1px),line
 .hg-feats .hg-feat *{border-radius:0}
 .hg-feats .hg-feat .hg-ic{width:64px;height:64px;display:flex;align-items:center;justify-content:center;background:#6ACA82;color:#1E2E2A;font-size:30px}
 .hg-feats .hg-feat:nth-child(even) .hg-ic{background:#1E2E2A;color:#6ACA82}
+.hg-feats .hg-feat.hg-feat-photo{background:linear-gradient(to bottom,rgba(106,202,130,0) 0%,rgba(106,202,130,0) 48%,rgba(106,202,130,.8) 74%,#6ACA82 92%),url(media/find-by-interest.jpg) 32% 0%/auto 110% no-repeat;color:#1E2E2A}
+.hg-feats .hg-feat.hg-feat-photo p,.hg-feats .hg-feat.hg-feat-photo h4{color:#1E2E2A}
+.hg-feats .hg-feat.hg-feat-photo h4{margin-top:auto;margin-bottom:0}
+.hg-feats .hg-feat:nth-child(4){background:linear-gradient(to bottom,rgba(106,202,130,.85) 0%,rgba(213,245,224,.85) 100%),url(media/compare-bg.jpg) center/cover no-repeat;color:#1E2E2A}
 .hg-feats .hg-feat h4{margin:0 0 12px;font-family:var(--display);font-stretch:118%;font-weight:800;font-size:clamp(22px,2.1vw,32px);line-height:1;text-transform:uppercase;letter-spacing:-.005em;color:inherit}
 .hg-feats .hg-feat p{margin:0;font-family:var(--font);font-size:17px;line-height:26px;opacity:.9;color:inherit}
 @media (max-width:900px){.hg-feats .hg-feat{min-height:340px}}
@@ -1509,7 +1513,7 @@ return '<section class="hg hg-hero">'
 +'<section class="hg hg-portal" aria-labelledby="portal-title"><div class="hg-cell hg-portal-cell">'+'<div class="hg-portal-top"><p class="hg-kicker">Compare before you decide</p><h2 id="portal-title" class="hg-portal-title">Every campus.<br>One directory.</h2></div>'+'<div class="hg-portal-bottom"><p class="hg-sub">Community colleges, CSU and UC campuses with their programs, faculty resources and distances from you.</p>'+'<div class="hg-portal-actions"><a class="hg-pill" href="#/schools"><span>Browse schools</span><span class="hg-round msym" aria-hidden="true">location_city</span></a>'+'<a class="hg-pill hg-pill-light" href="#/programs"><span>Explore programs</span><span class="hg-round msym" aria-hidden="true">school</span></a></div></div></div></section>'
 +'<section class="hg hg-feats">'
 +'<div class="hg-cell hg-feat"><span class="hg-ic msym" aria-hidden="true">verified</span><h4>Official sources</h4><p>Confirm each detail with the school.</p></div>'
-+'<div class="hg-cell hg-feat"><span class="hg-ic msym" aria-hidden="true">interests</span><h4>Find by interest</h4><p>Answer a few questions.</p></div>'
++'<div class="hg-cell hg-feat hg-feat-photo"><span class="hg-ic msym" aria-hidden="true">interests</span><h4>Find by interest</h4><p>Answer a few questions.</p></div>'
 +'<div class="hg-cell hg-feat"><span class="hg-ic msym" aria-hidden="true">near_me</span><h4>Near you</h4><p>Distances from your city.</p></div>'
 +'<div class="hg-cell hg-feat"><span class="hg-ic msym" aria-hidden="true">compare</span><h4>Compare</h4><p>Save up to three schools.</p></div></section>'
 +'<section class="hg hg-banner"><div class="hg-cell hg-cta"><h2>Choose.<br>Plan.<br>Go.</h2>'
